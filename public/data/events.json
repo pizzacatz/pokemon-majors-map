@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-11-30T22:42:25.033Z",
+    "generatedAt": "2026-12-02T07:01:44.354Z",
     "source": "scraper",
     "schemaVersion": 1
   },
@@ -128,7 +128,7 @@
         "registration": "https://rk9.gg/event/pokemon-birmingham-2027"
       },
       "registrationOpens": "2026-12-02T19:00:00+00:00",
-      "registrationSeenAt": null
+      "registrationSeenAt": "2026-12-02"
     },
     {
       "id": "special-2027-auckland-2027-auckland-pokemon-special-championsh",
