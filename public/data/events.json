@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-02T07:01:44.354Z",
+    "generatedAt": "2026-12-03T11:44:08.859Z",
     "source": "scraper",
     "schemaVersion": 1
   },
@@ -153,6 +153,31 @@
         "registration": null
       },
       "registrationOpens": null,
+      "registrationSeenAt": null
+    },
+    {
+      "id": "regional-2027-seattle-2027-seattle-pokemon-regional-championsh",
+      "name": "2027 Seattle Pokémon Regional Championships",
+      "type": "regional",
+      "formats": [
+        "tcg",
+        "vgc",
+        "go"
+      ],
+      "startDate": "2027-02-05",
+      "endDate": "2027-02-07",
+      "venue": null,
+      "address": null,
+      "city": "Seattle",
+      "country": "US",
+      "region": "NA",
+      "lat": 47.6038321,
+      "lng": -122.330062,
+      "links": {
+        "official": null,
+        "registration": "https://rk9.gg/event/pokemon-seattle-2027"
+      },
+      "registrationOpens": "2026-12-09T19:00:00-08:00",
       "registrationSeenAt": null
     },
     {
