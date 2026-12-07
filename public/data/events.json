@@ -1,35 +1,10 @@
 {
   "meta": {
-    "generatedAt": "2026-12-03T11:44:08.859Z",
+    "generatedAt": "2026-12-07T23:00:07.311Z",
     "source": "scraper",
     "schemaVersion": 1
   },
   "events": [
-    {
-      "id": "regional-2026-las-vegas-2027-las-vegas-pokemon-regional-champion",
-      "name": "2027 Las Vegas Pokémon Regional Championships",
-      "type": "regional",
-      "formats": [
-        "tcg",
-        "vgc",
-        "go"
-      ],
-      "startDate": "2026-12-04",
-      "endDate": "2026-12-06",
-      "venue": "Las Vegas Convention Center",
-      "address": "North Hall - N3 & N4, 3150 Paradise Rd, Las Vegas, NV 89109, United States",
-      "city": "Las Vegas",
-      "country": "US",
-      "region": "NA",
-      "lat": 36.1310204,
-      "lng": -115.1501804,
-      "links": {
-        "official": "https://championships.pokemon.com/en-us/events/regionals/2027/las-vegas",
-        "registration": "https://rk9.gg/event/pokemon-las-vegas-2027"
-      },
-      "registrationOpens": "2026-10-07T19:00:00-07:00",
-      "registrationSeenAt": "2026-10-07"
-    },
     {
       "id": "regional-2027-atlanta-2027-atlanta-pokemon-regional-championsh",
       "name": "2027 Atlanta Pokémon Regional Championships",
@@ -181,8 +156,8 @@
       "registrationSeenAt": null
     },
     {
-      "id": "international-2027-london-2027-pokemon-europe-international-champi",
-      "name": "2027 Pokémon Europe International Championships",
+      "id": "international-2027-london-2027-europe-pokemon-international-champi",
+      "name": "2027 Europe Pokémon International Championships Priority",
       "type": "international",
       "formats": [
         "tcg",
@@ -196,14 +171,14 @@
       "city": "London",
       "country": "GB",
       "region": "EU",
-      "lat": 51.5081127,
-      "lng": 0.0297071,
+      "lat": 51.5074456,
+      "lng": -0.1277653,
       "links": {
         "official": "https://championships.pokemon.com/en-us/events/internationals/2027/london",
-        "registration": null
+        "registration": "https://rk9.gg/event/pokemon-euic-2027"
       },
       "registrationOpens": null,
-      "registrationSeenAt": null
+      "registrationSeenAt": "2026-12-07"
     },
     {
       "id": "regional-2027-san-antonio-2027-san-antonio-pokemon-regional-champi",
