@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-07T23:00:07.311Z",
+    "generatedAt": "2026-12-10T00:11:47.949Z",
     "source": "scraper",
     "schemaVersion": 1
   },
@@ -153,7 +153,7 @@
         "registration": "https://rk9.gg/event/pokemon-seattle-2027"
       },
       "registrationOpens": "2026-12-09T19:00:00-08:00",
-      "registrationSeenAt": null
+      "registrationSeenAt": "2026-12-10"
     },
     {
       "id": "international-2027-london-2027-europe-pokemon-international-champi",
