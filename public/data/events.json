@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-10T00:11:47.949Z",
+    "generatedAt": "2026-12-16T04:24:31.753Z",
     "source": "scraper",
     "schemaVersion": 1
   },
@@ -157,7 +157,7 @@
     },
     {
       "id": "international-2027-london-2027-europe-pokemon-international-champi",
-      "name": "2027 Europe Pokémon International Championships Priority",
+      "name": "2027 Europe Pokémon International Championships Competitor",
       "type": "international",
       "formats": [
         "tcg",
