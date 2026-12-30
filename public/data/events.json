@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-21T19:10:48.873Z",
+    "generatedAt": "2026-12-30T17:07:50.768Z",
     "source": "scraper",
     "schemaVersion": 1
   },
@@ -203,7 +203,7 @@
         "registration": "https://rk9.gg/event/pokemon-san-antonio-2027"
       },
       "registrationOpens": "2026-12-30T19:00:00-06:00",
-      "registrationSeenAt": null
+      "registrationSeenAt": "2026-12-30"
     },
     {
       "id": "regional-2027-santiago-2027-santiago-pokemon-regional-champions",
@@ -228,7 +228,7 @@
         "registration": "https://rk9.gg/event/pokemon-santiago-2027"
       },
       "registrationOpens": "2026-12-30T19:00:00-03:00",
-      "registrationSeenAt": null
+      "registrationSeenAt": "2026-12-30"
     },
     {
       "id": "special-2027-johannesburg-2027-johannesburg-pokemon-special-champi",
